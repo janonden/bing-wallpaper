@@ -1,3 +1,7 @@
+#### 20261130 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)
+
+![](images/2026-11/20261130_QuiraingSkye_1920x1080.jpg)
+
 #### 20261129 Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)
 
 ![](images/2026-11/20261129_SommaroyBridge_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261119 The "Body of Knowledge" sculpture by Jaume Plensa at Goethe University in Frankfurt, Germany (© Todamo/Shutterstock)
 
 ![](images/2026-11/20261119_KnowledgeSculpture_1920x1080.jpg)
-
-#### 20261118 Pair of barn owls (© Zahoor Salmi/Getty Images)
-
-![](images/2026-11/20261118_BarnOwlsUnite_1920x1080.jpg)
 
 
 
