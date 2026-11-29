@@ -1,4 +1,4 @@
-#### 20261129 俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)
+#### 20261129 Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)
 
 ![](20261129_SommaroyBridge_1920x1080.jpg)
 
