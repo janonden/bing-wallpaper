@@ -1,4 +1,4 @@
-#### 20261130 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)
+#### 20261130 The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)
 
 ![](20261130_QuiraingSkye_1920x1080.jpg)
 
