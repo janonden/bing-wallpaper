@@ -1,3 +1,11 @@
+#### 20261203 Lagoons and limestone cliffs, Coron, Palawan, Philippines (© R.M. Nunes/Getty Images)
+
+![](images/2026-12/20261203_LimestonePhilippines_1920x1080.jpg)
+
+#### 20261202 The historic city of Valletta, Malta (© RudyBalasko/Getty Images)
+
+![](images/2026-12/20261202_ValettaSunrise_1920x1080.jpg)
+
 #### 20261201 Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)
 
 ![](images/2026-12/20261201_EmperorAntarctica_1920x1080.jpg)
@@ -49,14 +57,6 @@
 #### 20261121 Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)
 
 ![](images/2026-11/20261121_RedNice_1920x1080.jpg)
-
-#### 20261120 Coast redwoods near Melbourne, Victoria, Australia (© James Yu/Getty Images)
-
-![](images/2026-11/20261120_MelbourneRedwoods_1920x1080.jpg)
-
-#### 20261120 Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)
-
-![](images/2026-11/20261120_Megaptera_1920x1080.jpg)
 
 
 
