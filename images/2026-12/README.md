@@ -1,6 +1,14 @@
+#### 20261204 雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)
+
+![](20261204_CheetahLove_1920x1080.jpg)
+
 #### 20261203 Lagoons and limestone cliffs, Coron, Palawan, Philippines (© R.M. Nunes/Getty Images)
 
 ![](20261203_LimestonePhilippines_1920x1080.jpg)
+
+#### 20261203 Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)
+
+![](20261203_FicasBenghalensis_1920x1080.jpg)
 
 #### 20261202 The historic city of Valletta, Malta (© RudyBalasko/Getty Images)
 

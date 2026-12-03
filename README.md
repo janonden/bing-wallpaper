@@ -1,6 +1,14 @@
+#### 20261204 雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)
+
+![](images/2026-12/20261204_CheetahLove_1920x1080.jpg)
+
 #### 20261203 Lagoons and limestone cliffs, Coron, Palawan, Philippines (© R.M. Nunes/Getty Images)
 
 ![](images/2026-12/20261203_LimestonePhilippines_1920x1080.jpg)
+
+#### 20261203 Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)
+
+![](images/2026-12/20261203_FicasBenghalensis_1920x1080.jpg)
 
 #### 20261202 The historic city of Valletta, Malta (© RudyBalasko/Getty Images)
 
@@ -49,14 +57,6 @@
 #### 20261123 Fiddlehead fern (© Reza Saputra/Getty Images)
 
 ![](images/2026-11/20261123_FibonacciFern_1920x1080.jpg)
-
-#### 20261122 The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)
-
-![](images/2026-11/20261122_JustaHermitage_1920x1080.jpg)
-
-#### 20261121 Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)
-
-![](images/2026-11/20261121_RedNice_1920x1080.jpg)
 
 
 
