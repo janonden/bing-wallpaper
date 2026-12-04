@@ -1,4 +1,4 @@
-#### 20261204 雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)
+#### 20261204 Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)
 
 ![](20261204_CheetahLove_1920x1080.jpg)
 
