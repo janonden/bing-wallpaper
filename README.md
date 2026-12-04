@@ -1,3 +1,7 @@
+#### 20261205 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)
+
+![](images/2026-12/20261205_SanibelMangroves_1920x1080.jpg)
+
 #### 20261204 Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)
 
 ![](images/2026-12/20261204_CheetahLove_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261123 Icebergs, Ilulissat, Greenland (© James Yu/Getty Images)
 
 ![](images/2026-11/20261123_GreenIceberg_1920x1080.jpg)
-
-#### 20261123 Fiddlehead fern (© Reza Saputra/Getty Images)
-
-![](images/2026-11/20261123_FibonacciFern_1920x1080.jpg)
 
 
 
