@@ -1,4 +1,8 @@
-#### 20261205 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)
+#### 20261206 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)
+
+![](20261206_BlueDanube_1920x1080.jpg)
+
+#### 20261205 Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)
 
 ![](20261205_SanibelMangroves_1920x1080.jpg)
 
