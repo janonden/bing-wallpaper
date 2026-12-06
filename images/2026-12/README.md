@@ -1,3 +1,11 @@
+#### 20261207 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)
+
+![](20261207_DaxueY_1920x1080.jpg)
+
+#### 20261207 モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)
+
+![](20261207_BNPsunrise_1920x1080.jpg)
+
 #### 20261206 Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
 
 ![](20261206_BlueDanube_1920x1080.jpg)

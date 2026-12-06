@@ -1,3 +1,11 @@
+#### 20261207 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)
+
+![](images/2026-12/20261207_DaxueY_1920x1080.jpg)
+
+#### 20261207 モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)
+
+![](images/2026-12/20261207_BNPsunrise_1920x1080.jpg)
+
 #### 20261206 Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
 
 ![](images/2026-12/20261206_BlueDanube_1920x1080.jpg)
@@ -49,14 +57,6 @@
 #### 20261126 怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国 (© Peter Unger/Getty Images)
 
 ![](images/2026-11/20261126_RFHilo_1920x1080.jpg)
-
-#### 20261125 Sunset Point, Bryce Canyon National Park, Utah (© Colin D. Young/Alamy)
-
-![](images/2026-11/20261125_SunsetPoint_1920x1080.jpg)
-
-#### 20261124 Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)
-
-![](images/2026-11/20261124_CairngormsSquirrel_1920x1080.jpg)
 
 
 
