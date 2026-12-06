@@ -1,4 +1,4 @@
-#### 20261206 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)
+#### 20261206 Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
 
 ![](images/2026-12/20261206_BlueDanube_1920x1080.jpg)
 
