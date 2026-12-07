@@ -1,3 +1,11 @@
+#### 20261208 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)
+
+![](images/2026-12/20261208_LaplandTree_1920x1080.jpg)
+
+#### 20261207 American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)
+
+![](images/2026-12/20261207_PearlHarborFlag_1920x1080.jpg)
+
 #### 20261207 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)
 
 ![](images/2026-12/20261207_DaxueY_1920x1080.jpg)
@@ -49,14 +57,6 @@
 #### 20261127 Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)
 
 ![](images/2026-11/20261127_FaceCanyon_1920x1080.jpg)
-
-#### 20261126 Two wild tom turkeys (© davidsdodd/Getty Images)
-
-![](images/2026-11/20261126_WildTom_1920x1080.jpg)
-
-#### 20261126 怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国 (© Peter Unger/Getty Images)
-
-![](images/2026-11/20261126_RFHilo_1920x1080.jpg)
 
 
 

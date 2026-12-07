@@ -1,3 +1,11 @@
+#### 20261208 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)
+
+![](20261208_LaplandTree_1920x1080.jpg)
+
+#### 20261207 American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)
+
+![](20261207_PearlHarborFlag_1920x1080.jpg)
+
 #### 20261207 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)
 
 ![](20261207_DaxueY_1920x1080.jpg)
