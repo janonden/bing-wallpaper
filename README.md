@@ -1,3 +1,7 @@
+#### 20261209 阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)
+
+![](images/2026-12/20261209_TempleApollo_1920x1080.jpg)
+
 #### 20261208 Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)
 
 ![](images/2026-12/20261208_LaplandTree_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261128 Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)
 
 ![](images/2026-11/20261128_VltavaPrague_1920x1080.jpg)
-
-#### 20261127 Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)
-
-![](images/2026-11/20261127_FaceCanyon_1920x1080.jpg)
 
 
 
