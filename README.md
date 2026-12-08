@@ -1,4 +1,4 @@
-#### 20261208 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)
+#### 20261208 Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)
 
 ![](images/2026-12/20261208_LaplandTree_1920x1080.jpg)
 
