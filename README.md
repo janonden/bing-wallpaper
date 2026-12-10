@@ -1,3 +1,7 @@
+#### 20261210 黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)
+
+![](images/2026-12/20261210_CheshireDeer_1920x1080.jpg)
+
 #### 20261209 Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)
 
 ![](images/2026-12/20261209_TempleApollo_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261129 Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)
 
 ![](images/2026-11/20261129_SommaroyBridge_1920x1080.jpg)
-
-#### 20261128 Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)
-
-![](images/2026-11/20261128_VltavaPrague_1920x1080.jpg)
 
 
 

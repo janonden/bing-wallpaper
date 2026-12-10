@@ -1,3 +1,7 @@
+#### 20261210 黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)
+
+![](20261210_CheshireDeer_1920x1080.jpg)
+
 #### 20261209 Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)
 
 ![](20261209_TempleApollo_1920x1080.jpg)
