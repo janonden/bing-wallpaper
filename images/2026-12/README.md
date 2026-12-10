@@ -1,4 +1,8 @@
-#### 20261210 黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)
+#### 20261211 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)
+
+![](20261211_ChoptaTrek_1920x1080.jpg)
+
+#### 20261210 Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)
 
 ![](20261210_CheshireDeer_1920x1080.jpg)
 
