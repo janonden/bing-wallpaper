@@ -1,4 +1,4 @@
-#### 20261211 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)
+#### 20261211 Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)
 
 ![](images/2026-12/20261211_ChoptaTrek_1920x1080.jpg)
 
