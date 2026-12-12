@@ -1,3 +1,7 @@
+#### 20261212 一品红植株 (© egiadone/Getty Images)
+
+![](20261212_PoinsettiaSparkle_1920x1080.jpg)
+
 #### 20261211 Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)
 
 ![](20261211_ChoptaTrek_1920x1080.jpg)

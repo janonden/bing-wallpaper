@@ -1,3 +1,7 @@
+#### 20261212 一品红植株 (© egiadone/Getty Images)
+
+![](images/2026-12/20261212_PoinsettiaSparkle_1920x1080.jpg)
+
 #### 20261211 Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)
 
 ![](images/2026-12/20261211_ChoptaTrek_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261201 Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)
 
 ![](images/2026-12/20261201_EmperorAntarctica_1920x1080.jpg)
-
-#### 20261130 The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)
-
-![](images/2026-11/20261130_QuiraingSkye_1920x1080.jpg)
 
 
 
