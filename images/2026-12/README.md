@@ -1,4 +1,8 @@
-#### 20261212 一品红植株 (© egiadone/Getty Images)
+#### 20261213 夕阳下的冰岛马 (© Jude Limage/Getty Images)
+
+![](20261213_FourGait_1920x1080.jpg)
+
+#### 20261212 Poinsettia plant (© egiadone/Getty Images)
 
 ![](20261212_PoinsettiaSparkle_1920x1080.jpg)
 

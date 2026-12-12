@@ -1,4 +1,8 @@
-#### 20261212 一品红植株 (© egiadone/Getty Images)
+#### 20261213 夕阳下的冰岛马 (© Jude Limage/Getty Images)
+
+![](images/2026-12/20261213_FourGait_1920x1080.jpg)
+
+#### 20261212 Poinsettia plant (© egiadone/Getty Images)
 
 ![](images/2026-12/20261212_PoinsettiaSparkle_1920x1080.jpg)
 
@@ -53,10 +57,6 @@
 #### 20261202 The historic city of Valletta, Malta (© RudyBalasko/Getty Images)
 
 ![](images/2026-12/20261202_ValettaSunrise_1920x1080.jpg)
-
-#### 20261201 Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)
-
-![](images/2026-12/20261201_EmperorAntarctica_1920x1080.jpg)
 
 
 
