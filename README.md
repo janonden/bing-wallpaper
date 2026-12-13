@@ -1,4 +1,4 @@
-#### 20261213 夕阳下的冰岛马 (© Jude Limage/Getty Images)
+#### 20261213 Icelandic horses at sunset (© Jude Limage/Getty Images)
 
 ![](images/2026-12/20261213_FourGait_1920x1080.jpg)
 
