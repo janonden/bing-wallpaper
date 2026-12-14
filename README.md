@@ -1,4 +1,8 @@
-#### 20261214 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)
+#### 20261215 圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)
+
+![](images/2026-12/20261215_BlackForest_1920x1080.jpg)
+
+#### 20261214 Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)
 
 ![](images/2026-12/20261214_CarduelisFlammea_1920x1080.jpg)
 
@@ -53,10 +57,6 @@
 #### 20261203 Lagoons and limestone cliffs, Coron, Palawan, Philippines (© R.M. Nunes/Getty Images)
 
 ![](images/2026-12/20261203_LimestonePhilippines_1920x1080.jpg)
-
-#### 20261203 Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)
-
-![](images/2026-12/20261203_FicasBenghalensis_1920x1080.jpg)
 
 
 

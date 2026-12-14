@@ -1,4 +1,8 @@
-#### 20261214 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)
+#### 20261215 圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)
+
+![](20261215_BlackForest_1920x1080.jpg)
+
+#### 20261214 Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)
 
 ![](20261214_CarduelisFlammea_1920x1080.jpg)
 
