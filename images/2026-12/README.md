@@ -1,3 +1,7 @@
+#### 20261214 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)
+
+![](20261214_CarduelisFlammea_1920x1080.jpg)
+
 #### 20261213 Icelandic horses at sunset (© Jude Limage/Getty Images)
 
 ![](20261213_FourGait_1920x1080.jpg)

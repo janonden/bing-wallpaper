@@ -1,3 +1,7 @@
+#### 20261214 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)
+
+![](images/2026-12/20261214_CarduelisFlammea_1920x1080.jpg)
+
 #### 20261213 Icelandic horses at sunset (© Jude Limage/Getty Images)
 
 ![](images/2026-12/20261213_FourGait_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261203 Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)
 
 ![](images/2026-12/20261203_FicasBenghalensis_1920x1080.jpg)
-
-#### 20261202 The historic city of Valletta, Malta (© RudyBalasko/Getty Images)
-
-![](images/2026-12/20261202_ValettaSunrise_1920x1080.jpg)
 
 
 
