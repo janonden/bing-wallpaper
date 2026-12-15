@@ -1,4 +1,12 @@
-#### 20261215 圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)
+#### 20261216 日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)
+
+![](images/2026-12/20261216_Pokljuka_1920x1080.jpg)
+
+#### 20261216 Big Sur, California, USA (© kanonsky/Getty Images)
+
+![](images/2026-12/20261216_BigSurWild_1920x1080.jpg)
+
+#### 20261215 Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)
 
 ![](images/2026-12/20261215_BlackForest_1920x1080.jpg)
 
@@ -49,14 +57,6 @@
 #### 20261205 Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)
 
 ![](images/2026-12/20261205_SanibelMangroves_1920x1080.jpg)
-
-#### 20261204 Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)
-
-![](images/2026-12/20261204_CheetahLove_1920x1080.jpg)
-
-#### 20261203 Lagoons and limestone cliffs, Coron, Palawan, Philippines (© R.M. Nunes/Getty Images)
-
-![](images/2026-12/20261203_LimestonePhilippines_1920x1080.jpg)
 
 
 
