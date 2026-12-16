@@ -1,4 +1,4 @@
-#### 20261216 日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)
+#### 20261216 Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)
 
 ![](images/2026-12/20261216_Pokljuka_1920x1080.jpg)
 
