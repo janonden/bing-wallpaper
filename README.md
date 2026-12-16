@@ -1,3 +1,7 @@
+#### 20261217 第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)
+
+![](images/2026-12/20261217_TadamiLineTrain_1920x1080.jpg)
+
 #### 20261216 Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)
 
 ![](images/2026-12/20261216_Pokljuka_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261206 Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
 
 ![](images/2026-12/20261206_BlueDanube_1920x1080.jpg)
-
-#### 20261205 Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)
-
-![](images/2026-12/20261205_SanibelMangroves_1920x1080.jpg)
 
 
 

@@ -1,3 +1,7 @@
+#### 20261217 第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)
+
+![](20261217_TadamiLineTrain_1920x1080.jpg)
+
 #### 20261216 Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)
 
 ![](20261216_Pokljuka_1920x1080.jpg)
