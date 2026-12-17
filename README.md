@@ -1,3 +1,7 @@
+#### 20261218 韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)
+
+![](images/2026-12/20261218_PortoVenere_1920x1080.jpg)
+
 #### 20261218 Snow geese fly in Bosque del Apache wildlife refuge, New Mexico, USA (© John Morrison/Getty Images)
 
 ![](images/2026-12/20261218_BosqueGeese_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261207 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)
 
 ![](images/2026-12/20261207_DaxueY_1920x1080.jpg)
-
-#### 20261207 モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)
-
-![](images/2026-12/20261207_BNPsunrise_1920x1080.jpg)
 
 
 
