@@ -1,4 +1,8 @@
-#### 20261217 第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)
+#### 20261218 Snow geese fly in Bosque del Apache wildlife refuge, New Mexico, USA (© John Morrison/Getty Images)
+
+![](images/2026-12/20261218_BosqueGeese_1920x1080.jpg)
+
+#### 20261217 First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)
 
 ![](images/2026-12/20261217_TadamiLineTrain_1920x1080.jpg)
 
@@ -53,10 +57,6 @@
 #### 20261207 モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)
 
 ![](images/2026-12/20261207_BNPsunrise_1920x1080.jpg)
-
-#### 20261206 Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
-
-![](images/2026-12/20261206_BlueDanube_1920x1080.jpg)
 
 
 

@@ -1,4 +1,8 @@
-#### 20261217 第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)
+#### 20261218 Snow geese fly in Bosque del Apache wildlife refuge, New Mexico, USA (© John Morrison/Getty Images)
+
+![](20261218_BosqueGeese_1920x1080.jpg)
+
+#### 20261217 First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)
 
 ![](20261217_TadamiLineTrain_1920x1080.jpg)
 
