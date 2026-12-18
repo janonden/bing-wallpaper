@@ -1,3 +1,7 @@
+#### 20261219 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)
+
+![](images/2026-12/20261219_Ailuropoda_1920x1080.jpg)
+
 #### 20261218 Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)
 
 ![](images/2026-12/20261218_PortoVenere_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261207 American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)
 
 ![](images/2026-12/20261207_PearlHarborFlag_1920x1080.jpg)
-
-#### 20261207 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)
-
-![](images/2026-12/20261207_DaxueY_1920x1080.jpg)
 
 
 

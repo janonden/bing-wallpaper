@@ -1,3 +1,7 @@
+#### 20261219 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)
+
+![](20261219_Ailuropoda_1920x1080.jpg)
+
 #### 20261218 Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)
 
 ![](20261218_PortoVenere_1920x1080.jpg)
