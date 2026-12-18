@@ -1,4 +1,4 @@
-#### 20261218 韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)
+#### 20261218 Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)
 
 ![](images/2026-12/20261218_PortoVenere_1920x1080.jpg)
 
