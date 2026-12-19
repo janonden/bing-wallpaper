@@ -1,4 +1,4 @@
-#### 20261219 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)
+#### 20261219 Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)
 
 ![](images/2026-12/20261219_Ailuropoda_1920x1080.jpg)
 
