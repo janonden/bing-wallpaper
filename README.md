@@ -1,3 +1,7 @@
+#### 20261220 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)
+
+![](images/2026-12/20261220_Hamnoy_1920x1080.jpg)
+
 #### 20261219 Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)
 
 ![](images/2026-12/20261219_Ailuropoda_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261208 Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)
 
 ![](images/2026-12/20261208_LaplandTree_1920x1080.jpg)
-
-#### 20261207 American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)
-
-![](images/2026-12/20261207_PearlHarborFlag_1920x1080.jpg)
 
 
 
