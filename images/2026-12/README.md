@@ -1,4 +1,4 @@
-#### 20261220 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)
+#### 20261220 Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)
 
 ![](20261220_Hamnoy_1920x1080.jpg)
 
