@@ -1,3 +1,7 @@
+#### 20261221 北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)
+
+![](20261221_KunmingSolstice_1920x1080.jpg)
+
 #### 20261220 Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)
 
 ![](20261220_Hamnoy_1920x1080.jpg)

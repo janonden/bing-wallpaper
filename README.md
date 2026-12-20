@@ -1,3 +1,7 @@
+#### 20261221 北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)
+
+![](images/2026-12/20261221_KunmingSolstice_1920x1080.jpg)
+
 #### 20261220 Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)
 
 ![](images/2026-12/20261220_Hamnoy_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261209 Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)
 
 ![](images/2026-12/20261209_TempleApollo_1920x1080.jpg)
-
-#### 20261208 Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)
-
-![](images/2026-12/20261208_LaplandTree_1920x1080.jpg)
 
 
 
