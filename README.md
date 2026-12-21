@@ -1,4 +1,8 @@
-#### 20261221 北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)
+#### 20261222 : クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)
+
+![](images/2026-12/20261222_HolidayNeddick_1920x1080.jpg)
+
+#### 20261221 The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)
 
 ![](images/2026-12/20261221_KunmingSolstice_1920x1080.jpg)
 
@@ -53,10 +57,6 @@
 #### 20261210 Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)
 
 ![](images/2026-12/20261210_CheshireDeer_1920x1080.jpg)
-
-#### 20261209 Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)
-
-![](images/2026-12/20261209_TempleApollo_1920x1080.jpg)
 
 
 

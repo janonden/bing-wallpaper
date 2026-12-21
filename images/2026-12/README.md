@@ -1,4 +1,8 @@
-#### 20261221 北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)
+#### 20261222 : クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)
+
+![](20261222_HolidayNeddick_1920x1080.jpg)
+
+#### 20261221 The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)
 
 ![](20261221_KunmingSolstice_1920x1080.jpg)
 
