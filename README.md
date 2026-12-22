@@ -1,4 +1,8 @@
-#### 20261222 : クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)
+#### 20261223 Florianópolis, Campeche Beach, Brazil (© MaRabelo/Getty Images)
+
+![](images/2026-12/20261223_Campeche_1920x1080.jpg)
+
+#### 20261222 Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)
 
 ![](images/2026-12/20261222_HolidayNeddick_1920x1080.jpg)
 
@@ -53,10 +57,6 @@
 #### 20261211 Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)
 
 ![](images/2026-12/20261211_ChoptaTrek_1920x1080.jpg)
-
-#### 20261210 Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)
-
-![](images/2026-12/20261210_CheshireDeer_1920x1080.jpg)
 
 
 

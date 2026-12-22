@@ -1,4 +1,8 @@
-#### 20261222 : クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)
+#### 20261223 Florianópolis, Campeche Beach, Brazil (© MaRabelo/Getty Images)
+
+![](20261223_Campeche_1920x1080.jpg)
+
+#### 20261222 Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)
 
 ![](20261222_HolidayNeddick_1920x1080.jpg)
 
