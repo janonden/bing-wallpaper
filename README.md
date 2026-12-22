@@ -1,3 +1,7 @@
+#### 20261223 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)
+
+![](images/2026-12/20261223_EdinburghHoliday_1920x1080.jpg)
+
 #### 20261223 Florianópolis, Campeche Beach, Brazil (© MaRabelo/Getty Images)
 
 ![](images/2026-12/20261223_Campeche_1920x1080.jpg)
@@ -9,6 +13,10 @@
 #### 20261221 The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)
 
 ![](images/2026-12/20261221_KunmingSolstice_1920x1080.jpg)
+
+#### 20261221 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)
+
+![](images/2026-12/20261221_BNPsunrise_1920x1080.jpg)
 
 #### 20261220 Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)
 
@@ -49,14 +57,6 @@
 #### 20261213 Icelandic horses at sunset (© Jude Limage/Getty Images)
 
 ![](images/2026-12/20261213_FourGait_1920x1080.jpg)
-
-#### 20261212 Poinsettia plant (© egiadone/Getty Images)
-
-![](images/2026-12/20261212_PoinsettiaSparkle_1920x1080.jpg)
-
-#### 20261211 Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)
-
-![](images/2026-12/20261211_ChoptaTrek_1920x1080.jpg)
 
 
 
