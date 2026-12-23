@@ -1,3 +1,7 @@
+#### 20261224 圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)
+
+![](20261224_SantaStockings_1920x1080.jpg)
+
 #### 20261224 Braided glacial rivers flowing in Iceland (© Guang Cao/Getty Images)
 
 ![](20261224_IcelandBraided_1920x1080.jpg)

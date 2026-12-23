@@ -1,3 +1,7 @@
+#### 20261224 圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)
+
+![](images/2026-12/20261224_SantaStockings_1920x1080.jpg)
+
 #### 20261224 Braided glacial rivers flowing in Iceland (© Guang Cao/Getty Images)
 
 ![](images/2026-12/20261224_IcelandBraided_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261215 Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)
 
 ![](images/2026-12/20261215_BlackForest_1920x1080.jpg)
-
-#### 20261214 Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)
-
-![](images/2026-12/20261214_CarduelisFlammea_1920x1080.jpg)
 
 
 
