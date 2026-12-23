@@ -1,4 +1,8 @@
-#### 20261223 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)
+#### 20261224 Braided glacial rivers flowing in Iceland (© Guang Cao/Getty Images)
+
+![](20261224_IcelandBraided_1920x1080.jpg)
+
+#### 20261223 The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)
 
 ![](20261223_EdinburghHoliday_1920x1080.jpg)
 

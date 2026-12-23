@@ -1,4 +1,8 @@
-#### 20261223 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)
+#### 20261224 Braided glacial rivers flowing in Iceland (© Guang Cao/Getty Images)
+
+![](images/2026-12/20261224_IcelandBraided_1920x1080.jpg)
+
+#### 20261223 The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)
 
 ![](images/2026-12/20261223_EdinburghHoliday_1920x1080.jpg)
 
@@ -53,10 +57,6 @@
 #### 20261214 Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)
 
 ![](images/2026-12/20261214_CarduelisFlammea_1920x1080.jpg)
-
-#### 20261213 Icelandic horses at sunset (© Jude Limage/Getty Images)
-
-![](images/2026-12/20261213_FourGait_1920x1080.jpg)
 
 
 
