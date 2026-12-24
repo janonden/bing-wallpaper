@@ -1,4 +1,8 @@
-#### 20261224 圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)
+#### 20261225 冬のトナカイ、ラップランド地方、フィンランド (© Oliver Borchert/Shutterstock)
+
+![](images/2026-12/20261225_LittleReindeer_1920x1080.jpg)
+
+#### 20261224 Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)
 
 ![](images/2026-12/20261224_SantaStockings_1920x1080.jpg)
 
@@ -53,10 +57,6 @@
 #### 20261216 Big Sur, California, USA (© kanonsky/Getty Images)
 
 ![](images/2026-12/20261216_BigSurWild_1920x1080.jpg)
-
-#### 20261215 Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)
-
-![](images/2026-12/20261215_BlackForest_1920x1080.jpg)
 
 
 
