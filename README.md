@@ -1,4 +1,8 @@
-#### 20261225 冬のトナカイ、ラップランド地方、フィンランド (© Oliver Borchert/Shutterstock)
+#### 20261226 ピーク・ディストリクト国立公園、ダービーシャー州、イングランド  (© Pete Rowbottom/Getty Images)
+
+![](images/2026-12/20261226_DerbyshireSnow_1920x1080.jpg)
+
+#### 20261225 Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)
 
 ![](images/2026-12/20261225_LittleReindeer_1920x1080.jpg)
 
@@ -53,10 +57,6 @@
 #### 20261216 Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)
 
 ![](images/2026-12/20261216_Pokljuka_1920x1080.jpg)
-
-#### 20261216 Big Sur, California, USA (© kanonsky/Getty Images)
-
-![](images/2026-12/20261216_BigSurWild_1920x1080.jpg)
 
 
 
