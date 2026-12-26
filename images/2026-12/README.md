@@ -1,4 +1,4 @@
-#### 20261226 ピーク・ディストリクト国立公園、ダービーシャー州、イングランド  (© Pete Rowbottom/Getty Images)
+#### 20261226 Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)
 
 ![](20261226_DerbyshireSnow_1920x1080.jpg)
 
