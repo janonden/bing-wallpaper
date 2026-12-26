@@ -1,3 +1,7 @@
+#### 20261227 北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)
+
+![](20261227_GreenlandAurora_1920x1080.jpg)
+
 #### 20261226 Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)
 
 ![](20261226_DerbyshireSnow_1920x1080.jpg)

@@ -1,3 +1,7 @@
+#### 20261227 北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)
+
+![](images/2026-12/20261227_GreenlandAurora_1920x1080.jpg)
+
 #### 20261226 Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)
 
 ![](images/2026-12/20261226_DerbyshireSnow_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261217 First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)
 
 ![](images/2026-12/20261217_TadamiLineTrain_1920x1080.jpg)
-
-#### 20261216 Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)
-
-![](images/2026-12/20261216_Pokljuka_1920x1080.jpg)
 
 
 
