@@ -1,4 +1,8 @@
-#### 20261227 北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)
+#### 20261228 サース・バフー寺院、グワーリヤル城、マディヤ・プラデーシュ州、インド (© ImagesofIndia/Shutterstock)
+
+![](images/2026-12/20261228_GwaliorTemple_1920x1080.jpg)
+
+#### 20261227 Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)
 
 ![](images/2026-12/20261227_GreenlandAurora_1920x1080.jpg)
 
@@ -53,10 +57,6 @@
 #### 20261218 Snow geese fly in Bosque del Apache wildlife refuge, New Mexico, USA (© John Morrison/Getty Images)
 
 ![](images/2026-12/20261218_BosqueGeese_1920x1080.jpg)
-
-#### 20261217 First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)
-
-![](images/2026-12/20261217_TadamiLineTrain_1920x1080.jpg)
 
 
 

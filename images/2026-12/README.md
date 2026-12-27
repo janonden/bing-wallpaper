@@ -1,4 +1,8 @@
-#### 20261227 北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)
+#### 20261228 サース・バフー寺院、グワーリヤル城、マディヤ・プラデーシュ州、インド (© ImagesofIndia/Shutterstock)
+
+![](20261228_GwaliorTemple_1920x1080.jpg)
+
+#### 20261227 Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)
 
 ![](20261227_GreenlandAurora_1920x1080.jpg)
 
