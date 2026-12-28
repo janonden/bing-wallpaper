@@ -1,4 +1,12 @@
-#### 20261228 サース・バフー寺院、グワーリヤル城、マディヤ・プラデーシュ州、インド (© ImagesofIndia/Shutterstock)
+#### 20261229 Water lily leaves in the Amazon rainforest, Belém, Brazil (© Paulo Amorim/Getty Images)
+
+![](images/2026-12/20261229_Nymphaeaceae_1920x1080.jpg)
+
+#### 20261229 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)
+
+![](images/2026-12/20261229_BoholHills_1920x1080.jpg)
+
+#### 20261228 Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)
 
 ![](images/2026-12/20261228_GwaliorTemple_1920x1080.jpg)
 
@@ -49,14 +57,6 @@
 #### 20261219 Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)
 
 ![](images/2026-12/20261219_Ailuropoda_1920x1080.jpg)
-
-#### 20261218 Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)
-
-![](images/2026-12/20261218_PortoVenere_1920x1080.jpg)
-
-#### 20261218 Snow geese fly in Bosque del Apache wildlife refuge, New Mexico, USA (© John Morrison/Getty Images)
-
-![](images/2026-12/20261218_BosqueGeese_1920x1080.jpg)
 
 
 
