@@ -1,3 +1,7 @@
+#### 20261230 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)
+
+![](images/2026-12/20261230_CastleCalascio_1920x1080.jpg)
+
 #### 20261229 Water lily leaves in the Amazon rainforest, Belém, Brazil (© Paulo Amorim/Getty Images)
 
 ![](images/2026-12/20261229_Nymphaeaceae_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261220 Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)
 
 ![](images/2026-12/20261220_Hamnoy_1920x1080.jpg)
-
-#### 20261219 Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)
-
-![](images/2026-12/20261219_Ailuropoda_1920x1080.jpg)
 
 
 

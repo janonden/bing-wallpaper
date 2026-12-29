@@ -1,3 +1,7 @@
+#### 20261230 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)
+
+![](20261230_CastleCalascio_1920x1080.jpg)
+
 #### 20261229 Water lily leaves in the Amazon rainforest, Belém, Brazil (© Paulo Amorim/Getty Images)
 
 ![](20261229_Nymphaeaceae_1920x1080.jpg)
