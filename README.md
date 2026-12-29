@@ -2,7 +2,7 @@
 
 ![](images/2026-12/20261229_Nymphaeaceae_1920x1080.jpg)
 
-#### 20261229 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)
+#### 20261229 Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)
 
 ![](images/2026-12/20261229_BoholHills_1920x1080.jpg)
 
