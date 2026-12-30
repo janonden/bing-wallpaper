@@ -1,3 +1,7 @@
+#### 20261231 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)
+
+![](images/2026-12/20261231_LondonNYE_1920x1080.jpg)
+
 #### 20261230 Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)
 
 ![](images/2026-12/20261230_CastleCalascio_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261221 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)
 
 ![](images/2026-12/20261221_BNPsunrise_1920x1080.jpg)
-
-#### 20261220 Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)
-
-![](images/2026-12/20261220_Hamnoy_1920x1080.jpg)
 
 
 

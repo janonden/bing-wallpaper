@@ -1,3 +1,7 @@
+#### 20261231 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)
+
+![](20261231_LondonNYE_1920x1080.jpg)
+
 #### 20261230 Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)
 
 ![](20261230_CastleCalascio_1920x1080.jpg)
