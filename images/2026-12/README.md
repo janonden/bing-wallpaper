@@ -1,4 +1,4 @@
-#### 20261230 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)
+#### 20261230 Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)
 
 ![](20261230_CastleCalascio_1920x1080.jpg)
 
