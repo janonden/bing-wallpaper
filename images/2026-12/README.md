@@ -1,4 +1,4 @@
-#### 20261231 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)
+#### 20261231 Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)
 
 ![](20261231_LondonNYE_1920x1080.jpg)
 
