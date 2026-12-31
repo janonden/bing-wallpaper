@@ -1,3 +1,7 @@
+#### 20270101 在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)
+
+![](images/2027-01/20270101_TreeLions_1920x1080.jpg)
+
 #### 20261231 Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)
 
 ![](images/2026-12/20261231_LondonNYE_1920x1080.jpg)
@@ -54,10 +58,6 @@
 
 ![](images/2026-12/20261221_KunmingSolstice_1920x1080.jpg)
 
-#### 20261221 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)
-
-![](images/2026-12/20261221_BNPsunrise_1920x1080.jpg)
-
 
 
 
@@ -65,6 +65,8 @@
 #### all wallpaper
 
 
+
+- 2027&emsp;&emsp;[01](images/2027-01/README.md) 
 
 - 2026&emsp;&emsp;[12](images/2026-12/README.md) &emsp;&emsp;[11](images/2026-11/README.md) &emsp;&emsp;[10](images/2026-10/README.md) &emsp;&emsp;[09](images/2026-09/README.md) &emsp;&emsp;[08](images/2026-08/README.md) &emsp;&emsp;[07](images/2026-07/README.md) &emsp;&emsp;[06](images/2026-06/README.md) &emsp;&emsp;[05](images/2026-05/README.md) &emsp;&emsp;[04](images/2026-04/README.md) &emsp;&emsp;[03](images/2026-03/README.md) &emsp;&emsp;[02](images/2026-02/README.md) &emsp;&emsp;[01](images/2026-01/README.md) 
 
