@@ -1,4 +1,4 @@
-#### 20270101 在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)
+#### 20270101 Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)
 
 ![](images/2027-01/20270101_TreeLions_1920x1080.jpg)
 
