@@ -1,3 +1,7 @@
+#### 20270102 倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)
+
+![](images/2027-01/20270102_BlancMassif_1920x1080.jpg)
+
 #### 20270101 Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)
 
 ![](images/2027-01/20270101_TreeLions_1920x1080.jpg)
@@ -53,10 +57,6 @@
 #### 20261222 Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)
 
 ![](images/2026-12/20261222_HolidayNeddick_1920x1080.jpg)
-
-#### 20261221 The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)
-
-![](images/2026-12/20261221_KunmingSolstice_1920x1080.jpg)
 
 
 
