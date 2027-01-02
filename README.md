@@ -1,4 +1,8 @@
-#### 20270102 倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)
+#### 20270103 ツタンカーメンの黄金の棺、大エジプト博物館、ギザ、エジプト (© Mohamed el-Shahed/Getty Images)
+
+![](images/2027-01/20270103_GoldenKing_1920x1080.jpg)
+
+#### 20270102 Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)
 
 ![](images/2027-01/20270102_BlancMassif_1920x1080.jpg)
 
@@ -53,10 +57,6 @@
 #### 20261223 Florianópolis, Campeche Beach, Brazil (© MaRabelo/Getty Images)
 
 ![](images/2026-12/20261223_Campeche_1920x1080.jpg)
-
-#### 20261222 Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)
-
-![](images/2026-12/20261222_HolidayNeddick_1920x1080.jpg)
 
 
 
